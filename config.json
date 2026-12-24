@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Sociology",
+  "discipline": "Sociology",
+  "volume": 2,
+  "repository": "dragonfly-sociology-2",
+  "previous_volume": "dragonfly-sociology",
+  "active_until_full": "dragonfly-sociology",
+  "next_volume": "dragonfly-sociology-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
