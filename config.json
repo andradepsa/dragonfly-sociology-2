@@ -1,11 +1,13 @@
 {
   "project": "Dragonfly Sociology",
   "discipline": "Sociology",
+  "disciplines": [
+    "Sociology"
+  ],
+  "discipline_code": "soc2",
   "volume": 2,
   "repository": "dragonfly-sociology-2",
-  "previous_volume": "dragonfly-sociology",
-  "active_until_full": "dragonfly-sociology",
-  "next_volume": "dragonfly-sociology-2",
+  "site_base": "https://andradepsa.github.io/dragonfly-sociology-2",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
